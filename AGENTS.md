@@ -1,0 +1,16 @@
+# エージェントへの指示
+
+## 会社の決まり
+
+- 金額は整数（円）で扱い、浮動小数点数を使わない。
+- 日時は UTC で保存する。
+
+## このリポジトリ
+
+- PHP 8.4 を使う。
+- 変更したら `vendor/bin/phpstan analyse` を通す。
+
+## 改善をテンプレートに戻す
+
+ほかのリポジトリにも効く改善を見つけたら、更新ルールに従ってテンプレートに Issue を上げる。
+https://github.com/fair917/copier-loop-template/blob/main/docs/update-rules.md

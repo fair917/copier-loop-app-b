@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v1.0.0
+_src_path: gh:fair917/copier-loop-template
+modules:
+- ci
+- static-analysis
+- agent
+php_version: '8.4'
+phpstan_level: 5
+project_name: copier-loop-app-b
